@@ -1,0 +1,26 @@
+main: skulk.virus.evo.SculkVirus
+version: 1.0.0
+name: SculkVirus
+author: Kamee2d
+description: A Minecraft development project.
+api-version: 1.21
+
+commands:
+  sculkvirus:
+    description: Comando principal do SculkVirus
+    aliases: [sv, virus]
+    permission: sculkvirus.admin
+
+permissions:
+  sculkvirus.admin:
+    description: Permissão para administrar o SculkVirus
+    default: op
+  sculkvirus.give:
+    description: Infectar um jogador
+    default: op
+  sculkvirus.stage:
+    description: Alterar estágio de um jogador
+    default: op
+  sculkvirus.cure:
+    description: Curar um jogador
+    default: op
